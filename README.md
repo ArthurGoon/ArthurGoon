@@ -24,7 +24,7 @@ Análise de 915 aparelhos que separa quanto do preço vem da marca e quanto vem 
 **[Chance de gol nas Copas do Mundo](https://github.com/ArthurGoon/chance-de-gol)**<br>
 Modelo treinado na Copa de 2018 e testado na de 2022. Chegou perto do modelo comercial da StatsBomb (AUC de 0,80 contra 0,81).
 
-**Outros:** [o que explica o salário na NBA](https://github.com/ArthurGoon/salarios-nba) e [intervalos de previsão para a demanda de bicicletas](https://github.com/ArthurGoon/predicao-conformal).
+**Outro:** [o que explica o salário na NBA](https://github.com/ArthurGoon/salarios-nba).
 
 ## Ferramentas
 
