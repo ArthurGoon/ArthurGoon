@@ -19,12 +19,12 @@ Risco de cada jogador deixar a liga, com análise de sobrevivência, a mesma té
 Você marca um trecho de qualquer página e recebe um aviso quando ele muda. Tem servidor, agendador, banco de dados, painel e testes automatizados.
 
 **[O que define o preço de um celular](https://github.com/ArthurGoon/preco-de-celulares)**<br>
-Análise de 915 aparelhos que separa quanto do preço vem da marca e quanto vem do hardware. Com a mesma configuração, Apple e Sony custam cerca do dobro de um Oppo. [Abrir o painel interativo](https://arthurgoon.github.io/preco-de-celulares/).
+Análise de 915 versões de celulares e tablets que separa o peso da marca e do hardware no preço. Com a mesma ficha técnica, Sony e Apple custam cerca de 80% acima da média das marcas. [Abrir o painel interativo](https://arthurgoon.github.io/preco-de-celulares/).
 
 **[Chance de gol nas Copas do Mundo](https://github.com/ArthurGoon/chance-de-gol)**<br>
 Modelo treinado na Copa de 2018 e testado na de 2022. Chegou perto do modelo comercial da StatsBomb (AUC de 0,80 contra 0,81). [Abrir o mapa interativo](https://arthurgoon.github.io/chance-de-gol/).
 
-**Outros:** [redes neurais e modelos clássicos para o risco de óbito em internações respiratórias](https://github.com/ArthurGoon/sobrevida) e [o que explica o salário na NBA](https://github.com/ArthurGoon/salarios-nba).
+**Outros:** [redes neurais e modelos clássicos para o risco de óbito em internações respiratórias](https://github.com/ArthurGoon/sobrevida) e [o que explica o salário na NBA](https://github.com/ArthurGoon/salarios-nba), com [painel interativo](https://arthurgoon.github.io/salarios-nba/).
 
 ## Ferramentas
 
@@ -48,7 +48,7 @@ At InstaCarro I run more than 7 data and AI products on my own, from the busines
 - **[Crop yield prediction with neural networks](https://github.com/ArthurGoon/safra-multimodal)**: PyTorch network that combines field data, rainfall and vegetation images to predict the yield of 16,000 planted areas. Its error was 21% lower than the best LightGBM.
 - **[NFL career length (undergraduate thesis)](https://github.com/ArthurGoon/TCC_NFL)**: each player's risk of leaving the league, with survival analysis, the same technique used to predict customer churn. In the highest-risk group, about half left the following season. In the lowest, 2% at most.
 - **[Vigil: website change alerts](https://github.com/ArthurGoon/Vigil)**: you mark a section of any page and get an alert when it changes. Server, scheduler, database, dashboard and automated tests.
-- **[What drives the price of a smartphone](https://github.com/ArthurGoon/preco-de-celulares)**: with the same specs, Apple and Sony cost about twice as much as Oppo. [Interactive dashboard](https://arthurgoon.github.io/preco-de-celulares/).
+- **[What drives the price of a smartphone](https://github.com/ArthurGoon/preco-de-celulares)**: with the same specs, Sony and Apple cost about 80% more than the average brand. [Interactive dashboard](https://arthurgoon.github.io/preco-de-celulares/).
 - **[Goal probability in the World Cup](https://github.com/ArthurGoon/chance-de-gol)**: trained on 2018 and tested on 2022, close to StatsBomb's commercial model (AUC of 0.80 versus 0.81). [Interactive shot map](https://arthurgoon.github.io/chance-de-gol/).
 
 </details>
