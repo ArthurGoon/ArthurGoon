@@ -7,7 +7,7 @@ Na InstaCarro, respondo sozinho por mais de 7 produtos de dados e IA, do problem
 ## Projetos
 
 **[ClaimCheck: verificação de fatos com IA](https://github.com/ArthurGoon/ClaimCheck)**<br>
-Extensão de Chrome que confere as afirmações de uma página. Um LLM lê o texto, busca evidências na web e mostra as fontes. Em 160 afirmações verdadeiras ou falsas de uma base pública de checagem, acertou 85%.
+Extensão de Chrome que confere as afirmações de uma página. Um LLM lê o texto, busca evidências na web e mostra o trecho da fonte que decide. Em 160 afirmações de uma base pública de checagem, acertou 80%. Quando deu uma resposta, acertou 95%. [Abrir a demonstração](https://arthurgoon.github.io/ClaimCheck/).
 
 **[Previsão de safra com redes neurais](https://github.com/ArthurGoon/safra-multimodal)**<br>
 Rede neural em PyTorch que junta dados da lavoura, chuva e imagens de vegetação para prever a produtividade de 16 mil áreas de plantio. Errou 20% menos que o melhor LightGBM. [Abrir o painel](https://arthurgoon.github.io/safra-multimodal/).
@@ -44,7 +44,7 @@ Modelo treinado na Copa de 2018 e testado na de 2022. Chegou perto do modelo com
 
 At InstaCarro I run more than 7 data and AI products on my own, from the business problem to results measured in A/B tests. These are the projects I built outside work.
 
-- **[ClaimCheck: AI fact-checking](https://github.com/ArthurGoon/ClaimCheck)**: Chrome extension that checks the claims on a page. An LLM reads the text, searches the web for evidence and shows the sources. On 160 true or false claims from a public fact-checking dataset, it got 85% right.
+- **[ClaimCheck: AI fact-checking](https://github.com/ArthurGoon/ClaimCheck)**: Chrome extension that checks the claims on a page. An LLM reads the text, searches the web for evidence and shows the source passage that decides. On 160 claims from a public fact-checking dataset, it got 80% right, and 95% when it gave a verdict. [Recorded demo](https://arthurgoon.github.io/ClaimCheck/).
 - **[Crop yield prediction with neural networks](https://github.com/ArthurGoon/safra-multimodal)**: PyTorch network that combines field data, rainfall and vegetation images to predict the yield of 16,000 planted areas. Its error was 20% lower than the best LightGBM. [Interactive page](https://arthurgoon.github.io/safra-multimodal/).
 - **[NFL career length (undergraduate thesis)](https://github.com/ArthurGoon/TCC_NFL)**: each player's risk of leaving the league, with survival analysis, the same technique used to predict customer churn. In the highest-risk group, about half left the following season. In the lowest, 2% at most.
 - **[Vigil: website change alerts](https://github.com/ArthurGoon/Vigil)**: you mark a section of any page and get an alert when it changes. Server, scheduler, database, dashboard and automated tests. [Try it in the browser](https://arthurgoon.github.io/Vigil/).
