@@ -16,7 +16,7 @@ Rede neural em PyTorch que junta dados da lavoura, chuva e imagens de vegetaçã
 Risco de cada jogador deixar a liga, com análise de sobrevivência, a mesma técnica usada para prever cancelamento de clientes. No grupo de maior risco, cerca de metade saiu na temporada seguinte. No de menor, no máximo 2%.
 
 **[Vigil: alertas de mudança em sites](https://github.com/ArthurGoon/Vigil)**<br>
-Você marca um trecho de qualquer página e recebe um aviso quando ele muda. Tem servidor, agendador, banco de dados, painel e testes automatizados.
+Você marca um trecho de qualquer página e recebe um aviso quando ele muda. Tem servidor, agendador, banco de dados, painel e testes automatizados. [Testar no navegador](https://arthurgoon.github.io/Vigil/).
 
 **[O que define o preço de um celular](https://github.com/ArthurGoon/preco-de-celulares)**<br>
 Análise de 915 versões de celulares e tablets que separa o peso da marca e do hardware no preço. Com a mesma ficha técnica, Sony e Apple custam cerca de 80% acima da média das marcas. [Abrir o painel interativo](https://arthurgoon.github.io/preco-de-celulares/).
@@ -47,7 +47,7 @@ At InstaCarro I run more than 7 data and AI products on my own, from the busines
 - **[ClaimCheck: AI fact-checking](https://github.com/ArthurGoon/ClaimCheck)**: Chrome extension that checks the claims on a page. An LLM reads the text, searches the web for evidence and shows the sources. On 160 true or false claims from a public fact-checking dataset, it got 85% right.
 - **[Crop yield prediction with neural networks](https://github.com/ArthurGoon/safra-multimodal)**: PyTorch network that combines field data, rainfall and vegetation images to predict the yield of 16,000 planted areas. Its error was 21% lower than the best LightGBM.
 - **[NFL career length (undergraduate thesis)](https://github.com/ArthurGoon/TCC_NFL)**: each player's risk of leaving the league, with survival analysis, the same technique used to predict customer churn. In the highest-risk group, about half left the following season. In the lowest, 2% at most.
-- **[Vigil: website change alerts](https://github.com/ArthurGoon/Vigil)**: you mark a section of any page and get an alert when it changes. Server, scheduler, database, dashboard and automated tests.
+- **[Vigil: website change alerts](https://github.com/ArthurGoon/Vigil)**: you mark a section of any page and get an alert when it changes. Server, scheduler, database, dashboard and automated tests. [Try it in the browser](https://arthurgoon.github.io/Vigil/).
 - **[What drives the price of a smartphone](https://github.com/ArthurGoon/preco-de-celulares)**: with the same specs, Sony and Apple cost about 80% more than the average brand. [Interactive dashboard](https://arthurgoon.github.io/preco-de-celulares/).
 - **[Goal probability in the World Cup](https://github.com/ArthurGoon/chance-de-gol)**: trained on 2018 and tested on 2022, close to StatsBomb's commercial model (AUC of 0.80 versus 0.81). [Interactive shot map](https://arthurgoon.github.io/chance-de-gol/).
 
