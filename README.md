@@ -2,11 +2,24 @@
 
 **Cientista de Dados | Machine Learning, IA Generativa, Analytics e Engenharia de Dados**
 
-Na InstaCarro, respondo sozinho por mais de 7 produtos de dados e IA, do problema de negócio ao resultado medido em teste A/B. Aqui ficam os projetos que fiz fora do trabalho.
+Em oito meses passei de estagiário a cientista de dados. Hoje, na InstaCarro, respondo sozinho por mais de 7 produtos de dados e IA.
+
+Comecei montando dashboards para o time de produto. Depois assumi um modelo que não evoluía havia meses, melhorei o resultado e ganhei espaço para tocar projetos inteiros. Desde então faço o caminho completo: entendo o problema com o time de negócio, preparo os dados, desenvolvo a solução, coloco no ar e acompanho o resultado.
+
+Fiz Estatística na UFSCar. É ela que me ajuda a separar um ganho real de uma coincidência e a explicar a diferença para quem não é da área.
+
+## O que eu faço
+
+| Área | Entregas | Ferramentas |
+|---|---|---|
+| **Análise de dados** | Indicadores, funil, dashboards e testes A/B | SQL, Power BI, Tableau, Looker, Metabase, Excel |
+| **Machine learning** | Modelos de previsão, classificação e segmentação | Python, R, Pandas, Scikit-Learn, XGBoost, PyTorch |
+| **IA generativa** | Agentes, RAG e automações com LLMs | LangChain, LangGraph, n8n |
+| **Engenharia de dados** | Pipelines, ETL, APIs e monitoramento | Databricks, PySpark, Airflow, MLflow, Docker, FastAPI, AWS, Google Cloud, Azure |
 
 ## Projetos
 
-Clique em uma imagem para abrir o projeto e mexer nele.
+Clique em uma imagem para abrir o projeto no navegador, sem instalar nada.
 
 <table>
 <tr>
@@ -67,13 +80,6 @@ Clique em uma imagem para abrir o projeto e mexer nele.
 </tr>
 </table>
 
-## Ferramentas
-
-**Linguagens e modelos:** Python, SQL, R, Pandas, Scikit-Learn, XGBoost, PyTorch<br>
-**IA generativa:** LLMs, agentes, RAG, LangChain, LangGraph, n8n<br>
-**Analytics:** Power BI, Tableau, Looker, Metabase, Excel<br>
-**Engenharia e produção:** Databricks, PySpark, Airflow, MLflow, Docker, FastAPI, AWS, Google Cloud, Azure
-
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/arthurgon/) | [arthurp.gon@gmail.com](mailto:arthurp.gon@gmail.com) | São Paulo, SP
@@ -83,7 +89,9 @@ Clique em uma imagem para abrir o projeto e mexer nele.
 
 **Data Scientist | Machine Learning, Generative AI, Analytics and Data Engineering**
 
-At InstaCarro I run more than 7 data and AI products on my own, from the business problem to results measured in A/B tests. These are the projects I built outside work.
+In eight months I went from intern to data scientist. Today, at InstaCarro, I run more than 7 data and AI products on my own.
+
+I started out building dashboards for the product team. Then I took over a model that had not improved in months, raised its results and earned the room to run whole projects. Since then I have covered the full path: I work out the problem with the business team, prepare the data, develop the solution, ship it and track the results. I studied Statistics at UFSCar.
 
 - **[ClaimCheck: AI fact-checking](https://github.com/ArthurGoon/ClaimCheck)**: Chrome extension that checks the claims on a page. An LLM reads the text, searches the web for evidence and shows the source passage that decides. On 160 claims from a public fact-checking dataset, it got 80% right, and 95% when it gave a verdict. [Recorded demo](https://arthurgoon.github.io/ClaimCheck/).
 - **[Crop yield prediction with neural networks](https://github.com/ArthurGoon/safra-multimodal)**: PyTorch network that combines field data, rainfall and vegetation images to predict the yield of 16,000 planted areas. Its error was 20% lower than the best LightGBM. [Interactive page](https://arthurgoon.github.io/safra-multimodal/).
