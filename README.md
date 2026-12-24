@@ -23,59 +23,59 @@ Clique em uma imagem para abrir o projeto no navegador, sem instalar nada.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://arthurgoon.github.io/ClaimCheck/"><img src="imagens/ClaimCheck.jpg" alt="O site afirma. A fonte confirma? Uma frase marcada ligada ao trecho da Wikipedia, com o carimbo Refutada" width="100%"></a>
-<h3>ClaimCheck: verificação de fatos com IA</h3>
-<p>Extensão de Chrome que confere as afirmações de uma página e mostra o trecho da fonte que decide. Acertou 80% de 160 afirmações, e 95% quando deu uma resposta.</p>
-<p><b><a href="https://arthurgoon.github.io/ClaimCheck/">Checar uma frase</a></b> | <a href="https://github.com/ArthurGoon/ClaimCheck">Código</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://arthurgoon.github.io/safra-multimodal/"><img src="imagens/safra-multimodal.jpg" alt="Lavoura vista de cima com a previsão de toneladas por hectare escrita no chão" width="100%"></a>
-<h3>Previsão de safra com rede neural</h3>
-<p>Rede em PyTorch que junta dados da lavoura, chuva e imagem de vegetação. Errou 20% menos que o melhor LightGBM em 16 mil áreas de plantio.</p>
-<p><b><a href="https://arthurgoon.github.io/safra-multimodal/">Mexer na lavoura</a></b> | <a href="https://github.com/ArthurGoon/safra-multimodal">Código</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://arthurgoon.github.io/chance-de-gol/"><img src="imagens/chance-de-gol.jpg" alt="Qualidade ou sorte? Os chutes de Mbappé no campo: 10 gols, 4,9 esperados" width="100%"></a>
-<h3>Chance de gol nas Copas do Mundo</h3>
-<p>Quem fez mais gols do que o esperado, e quanto disso cabe na sorte. O modelo ordena os chutes quase tão bem quanto o da StatsBomb (AUC de 0,80 contra 0,81).</p>
-<p><b><a href="https://arthurgoon.github.io/chance-de-gol/">Rever os chutes</a></b> | <a href="https://github.com/ArthurGoon/chance-de-gol">Código</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://arthurgoon.github.io/preco-de-celulares/"><img src="imagens/preco-de-celulares.jpg" alt="Preço de celular: ficha técnica ou marca? Cada aparelho em uma prateleira, acima ou abaixo do preço da ficha" width="100%"></a>
-<h3>O que define o preço de um celular</h3>
-<p>Dashboard com 915 versões de aparelhos que separa o peso da marca e do hardware. Com a mesma ficha técnica, Sony e Apple custam cerca de 80% acima da média das marcas.</p>
-<p><b><a href="https://arthurgoon.github.io/preco-de-celulares/">Abrir o dashboard</a></b> | <a href="https://github.com/ArthurGoon/preco-de-celulares">Código</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td colspan="6" width="100%" valign="top">
 <a href="https://arthurgoon.github.io/Vigil/"><img src="imagens/Vigil.jpg" alt="Marque. Durma. Acorde sabendo. À noite, um facho de luz ilumina o trecho circulado em um site: 38 lugares, R$ 60" width="100%"></a>
 <h3>Vigil: alertas de mudança em sites</h3>
 <p>Você marca um trecho de qualquer página e recebe um aviso quando ele muda. Tem servidor, agendador, banco de dados, painel e testes automatizados.</p>
 <p><b><a href="https://arthurgoon.github.io/Vigil/">Testar no navegador</a></b> | <a href="https://github.com/ArthurGoon/Vigil">Código</a></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://arthurgoon.github.io/carreira-nfl/"><img src="imagens/nfl.jpg" alt="Quem está perto de deixar a NFL? No campo, um X marca cada um dos 75 em 100 corredores que jogam no máximo mais uma temporada" width="100%"></a>
-<h3>Quem está perto de deixar a NFL? (TCC)</h3>
-<p>Análise de sobrevivência, a mesma técnica usada para prever cancelamento de clientes. No grupo de maior risco, 75 em cada 100 corredores jogam no máximo mais uma temporada. No de menor, 10.</p>
-<p><b><a href="https://arthurgoon.github.io/carreira-nfl/">Arrastar o risco</a></b> | <a href="https://github.com/ArthurGoon/TCC_NFL">Tese e código</a></p>
-</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://arthurgoon.github.io/salarios-nba/"><img src="imagens/salarios-nba.jpg" alt="Quanto ele ganha por ano? Haliburton de costas para o placar: 4,2 milhões de dólares. Quem joga igual recebe 25,4" width="100%"></a>
-<h3>O que explica o salário na NBA</h3>
-<p>Haliburton recebia 4,2 milhões de dólares, e quem joga igual recebia 25,4. No primeiro contrato manda a ordem do draft. Depois, o desempenho e a idade.</p>
-<p><b><a href="https://arthurgoon.github.io/salarios-nba/">Dar um palpite</a></b> | <a href="https://github.com/ArthurGoon/salarios-nba">Código</a></p>
+<td colspan="3" width="50%" valign="top">
+<a href="https://arthurgoon.github.io/safra-multimodal/"><img src="imagens/safra-multimodal.jpg" alt="Lavoura vista de cima com a previsão de toneladas por hectare escrita no chão" width="100%"></a>
+<h3>Previsão de safra com rede neural</h3>
+<p>Rede em PyTorch que junta dados da lavoura, chuva e imagem de vegetação. Errou 20% menos que o melhor LightGBM em 16 mil áreas de plantio.</p>
+<p><b><a href="https://arthurgoon.github.io/safra-multimodal/">Mexer na lavoura</a></b> | <a href="https://github.com/ArthurGoon/safra-multimodal">Código</a></p>
 </td>
-<td width="50%" valign="top">
+<td colspan="3" width="50%" valign="top">
 <a href="https://arthurgoon.github.io/sobrevida/"><img src="imagens/sobrevida.jpg" alt="De cada 100 internados, quantos morrem? Cem pessoas diante de um hospital e 24 mortes previstas em 28 dias" width="100%"></a>
 <h3>Risco em internações respiratórias</h3>
 <p>Redes neurais contra modelos clássicos em 194 mil internações. Trocar de modelo mudou pouco; usar dados recentes ajudou mais.</p>
 <p><b><a href="https://arthurgoon.github.io/sobrevida/">Arrastar a idade</a></b> | <a href="https://github.com/ArthurGoon/sobrevida">Código</a></p>
+</td>
+</tr>
+<tr>
+<td colspan="3" width="50%" valign="top">
+<a href="https://arthurgoon.github.io/ClaimCheck/"><img src="imagens/ClaimCheck.jpg" alt="O site afirma. A fonte confirma? Uma frase marcada ligada ao trecho da Wikipedia, com o carimbo Refutada" width="100%"></a>
+<h3>ClaimCheck: verificação de fatos com IA</h3>
+<p>Extensão de Chrome que confere as afirmações de uma página e mostra o trecho da fonte que decide. Acertou 80% de 160 afirmações, e 95% quando deu uma resposta.</p>
+<p><b><a href="https://arthurgoon.github.io/ClaimCheck/">Checar uma frase</a></b> | <a href="https://github.com/ArthurGoon/ClaimCheck">Código</a></p>
+</td>
+<td colspan="3" width="50%" valign="top">
+<a href="https://arthurgoon.github.io/chance-de-gol/"><img src="imagens/chance-de-gol.jpg" alt="Qualidade ou sorte? Os chutes de Mbappé no campo: 10 gols, 4,9 esperados" width="100%"></a>
+<h3>Chance de gol nas Copas do Mundo</h3>
+<p>Quem fez mais gols do que o esperado, e quanto disso cabe na sorte. O modelo ordena os chutes quase tão bem quanto o da StatsBomb (AUC de 0,80 contra 0,81).</p>
+<p><b><a href="https://arthurgoon.github.io/chance-de-gol/">Rever os chutes</a></b> | <a href="https://github.com/ArthurGoon/chance-de-gol">Código</a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="33%" valign="top">
+<a href="https://arthurgoon.github.io/preco-de-celulares/"><img src="imagens/preco-de-celulares.jpg" alt="Preço de celular: ficha técnica ou marca? Cada aparelho em uma prateleira, acima ou abaixo do preço da ficha" width="100%"></a>
+<h3>O que define o preço de um celular</h3>
+<p>Com a mesma ficha técnica, Sony e Apple custam cerca de 80% acima da média das marcas.</p>
+<p><b><a href="https://arthurgoon.github.io/preco-de-celulares/">Abrir o dashboard</a></b> | <a href="https://github.com/ArthurGoon/preco-de-celulares">Código</a></p>
+</td>
+<td colspan="2" width="33%" valign="top">
+<a href="https://arthurgoon.github.io/carreira-nfl/"><img src="imagens/nfl.jpg" alt="Quem está perto de deixar a NFL? No campo, um X marca cada um dos 75 em 100 corredores que jogam no máximo mais uma temporada" width="100%"></a>
+<h3>Quem está perto de deixar a NFL? (TCC)</h3>
+<p>O que muda o risco de cada jogador. Para um corredor, cinco jogos perdidos a mais vêm com 55% mais risco.</p>
+<p><b><a href="https://arthurgoon.github.io/carreira-nfl/">Arrastar o risco</a></b> | <a href="https://github.com/ArthurGoon/TCC_NFL">Tese e código</a></p>
+</td>
+<td colspan="2" width="33%" valign="top">
+<a href="https://arthurgoon.github.io/salarios-nba/"><img src="imagens/salarios-nba.jpg" alt="Quanto ele ganha por ano? Haliburton de costas para o placar: 4,2 milhões de dólares. Quem joga igual recebe 25,4" width="100%"></a>
+<h3>O que explica o salário na NBA</h3>
+<p>Haliburton recebia 4,2 milhões de dólares, e quem joga igual, 25,4. No primeiro contrato manda a ordem do draft.</p>
+<p><b><a href="https://arthurgoon.github.io/salarios-nba/">Dar um palpite</a></b> | <a href="https://github.com/ArthurGoon/salarios-nba">Código</a></p>
 </td>
 </tr>
 </table>
@@ -93,13 +93,13 @@ In eight months I went from intern to data scientist. Today, at InstaCarro, I ru
 
 I started out building dashboards for the product team. Then I took over a model that had not improved in months, raised its results and earned the room to run whole projects. Since then I have covered the full path: I work out the problem with the business team, prepare the data, develop the solution, ship it and track the results. I studied Statistics at UFSCar.
 
-- **[ClaimCheck: AI fact-checking](https://github.com/ArthurGoon/ClaimCheck)**: Chrome extension that checks the claims on a page. An LLM reads the text, searches the web for evidence and shows the source passage that decides. On 160 claims from a public fact-checking dataset, it got 80% right, and 95% when it gave a verdict. [Recorded demo](https://arthurgoon.github.io/ClaimCheck/).
-- **[Crop yield prediction with neural networks](https://github.com/ArthurGoon/safra-multimodal)**: PyTorch network that combines field data, rainfall and vegetation images to predict the yield of 16,000 planted areas. Its error was 20% lower than the best LightGBM. [Interactive page](https://arthurgoon.github.io/safra-multimodal/).
-- **[Who is close to leaving the NFL? (undergraduate thesis)](https://github.com/ArthurGoon/TCC_NFL)**: survival analysis, the same technique used to predict customer churn. In the highest-risk group, 75 of every 100 running backs play at most one more season. In the lowest, 10. [Interactive page](https://arthurgoon.github.io/carreira-nfl/).
 - **[Vigil: website change alerts](https://github.com/ArthurGoon/Vigil)**: you mark a section of any page and get an alert when it changes. Server, scheduler, database, dashboard and automated tests. [Try it in the browser](https://arthurgoon.github.io/Vigil/).
-- **[What drives the price of a smartphone](https://github.com/ArthurGoon/preco-de-celulares)**: with the same specs, Sony and Apple cost about 80% more than the average brand. [Interactive dashboard](https://arthurgoon.github.io/preco-de-celulares/).
-- **[Goal probability in the World Cup](https://github.com/ArthurGoon/chance-de-gol)**: trained on 2018 and tested on 2022, close to StatsBomb's commercial model (AUC of 0.80 versus 0.81). [Interactive shot map](https://arthurgoon.github.io/chance-de-gol/).
-- **[What explains NBA salaries](https://github.com/ArthurGoon/salarios-nba)**: the 446 salaries of 2022-23 against what each player's game suggests. On the first contract, draft order rules. After that, stats and age do. [Interactive scoreboard](https://arthurgoon.github.io/salarios-nba/).
+- **[Crop yield prediction with neural networks](https://github.com/ArthurGoon/safra-multimodal)**: PyTorch network that combines field data, rainfall and vegetation images to predict the yield of 16,000 planted areas. Its error was 20% lower than the best LightGBM. [Interactive page](https://arthurgoon.github.io/safra-multimodal/).
 - **[Risk in respiratory hospitalizations](https://github.com/ArthurGoon/sobrevida)**: neural networks against classical survival models on 194,000 hospital stays. Switching models changed little, and training on recent data helped more. [Interactive study](https://arthurgoon.github.io/sobrevida/).
+- **[ClaimCheck: AI fact-checking](https://github.com/ArthurGoon/ClaimCheck)**: Chrome extension that checks the claims on a page. An LLM reads the text, searches the web for evidence and shows the source passage that decides. On 160 claims from a public fact-checking dataset, it got 80% right, and 95% when it gave a verdict. [Recorded demo](https://arthurgoon.github.io/ClaimCheck/).
+- **[Goal probability in the World Cup](https://github.com/ArthurGoon/chance-de-gol)**: trained on 2018 and tested on 2022, close to StatsBomb's commercial model (AUC of 0.80 versus 0.81). [Interactive shot map](https://arthurgoon.github.io/chance-de-gol/).
+- **[What drives the price of a smartphone](https://github.com/ArthurGoon/preco-de-celulares)**: with the same specs, Sony and Apple cost about 80% more than the average brand. [Interactive dashboard](https://arthurgoon.github.io/preco-de-celulares/).
+- **[Who is close to leaving the NFL? (undergraduate thesis)](https://github.com/ArthurGoon/TCC_NFL)**: what separates one player's risk from another's, across 1,151 players from 2012 to 2024. For a running back, five more missed games come with 55% more risk of leaving the league. For a receiver, what counts is being the team's target. [Interactive page](https://arthurgoon.github.io/carreira-nfl/).
+- **[What explains NBA salaries](https://github.com/ArthurGoon/salarios-nba)**: the 446 salaries of 2022-23 against what each player's game suggests. On the first contract, draft order rules. After that, stats and age do. [Interactive scoreboard](https://arthurgoon.github.io/salarios-nba/).
 
 </details>
