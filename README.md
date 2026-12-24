@@ -75,12 +75,12 @@ Clique em uma imagem para abrir o projeto no navegador, sem instalar nada.
 <td colspan="4" width="67%">
 <h3>Quem está perto de deixar a NFL? (TCC)</h3>
 <p>O que muda o risco de cada jogador. Para um corredor, cinco jogos perdidos a mais vêm com 55% mais risco.</p>
-<p><b><a href="https://arthurgoon.github.io/carreira-nfl/">Arrastar o risco</a></b> | <a href="https://github.com/ArthurGoon/TCC_NFL">Tese e código</a></p>
+<p><b><a href="https://arthurgoon.github.io/carreira-nfl/">Montar uma temporada</a></b> | <a href="https://github.com/ArthurGoon/TCC_NFL">Tese e código</a></p>
 </td>
 </tr>
 <tr>
 <td colspan="2" width="33%">
-<a href="https://arthurgoon.github.io/salarios-nba/"><img src="imagens/salarios-nba.jpg" alt="Quanto ele ganha por ano? Haliburton de costas para o placar: 4,2 milhões de dólares. Quem joga igual recebe 25,4" width="100%"></a>
+<a href="https://arthurgoon.github.io/salarios-nba/"><img src="imagens/salarios-nba.jpg" alt="Ele ganha pelo que joga? Em uma quadra marcada em milhões de dólares, a bola de Haliburton cai em 4,2 e a cesta de quem joga igual está em 25,4" width="100%"></a>
 </td>
 <td colspan="4" width="67%">
 <h3>O que explica o salário na NBA</h3>
@@ -110,6 +110,6 @@ I started out building dashboards for the product team. Then I took over a model
 - **[Goal probability in the World Cup](https://github.com/ArthurGoon/chance-de-gol)**: trained on 2018 and tested on 2022, close to StatsBomb's commercial model (AUC of 0.80 versus 0.81). [Interactive shot map](https://arthurgoon.github.io/chance-de-gol/).
 - **[What drives the price of a smartphone](https://github.com/ArthurGoon/preco-de-celulares)**: with the same specs, Sony and Apple cost about 80% more than the average brand. [Interactive dashboard](https://arthurgoon.github.io/preco-de-celulares/).
 - **[Who is close to leaving the NFL? (undergraduate thesis)](https://github.com/ArthurGoon/TCC_NFL)**: what separates one player's risk from another's, across 1,151 players from 2012 to 2024. For a running back, five more missed games come with 55% more risk of leaving the league. For a receiver, what counts is being the team's target. [Interactive page](https://arthurgoon.github.io/carreira-nfl/).
-- **[What explains NBA salaries](https://github.com/ArthurGoon/salarios-nba)**: the 446 salaries of 2022-23 against what each player's game suggests. On the first contract, draft order rules. After that, stats and age do. [Interactive scoreboard](https://arthurgoon.github.io/salarios-nba/).
+- **[What explains NBA salaries](https://github.com/ArthurGoon/salarios-nba)**: the 446 salaries of 2022-23 against what each player's game suggests. On the first contract, draft order rules. After that, stats and age do. [Interactive page](https://arthurgoon.github.io/salarios-nba/).
 
 </details>
