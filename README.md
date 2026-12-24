@@ -59,20 +59,30 @@ Clique em uma imagem para abrir o projeto no navegador, sem instalar nada.
 </td>
 </tr>
 <tr>
-<td colspan="2" width="33%" valign="top">
+<td colspan="2" width="33%">
 <a href="https://arthurgoon.github.io/preco-de-celulares/"><img src="imagens/preco-de-celulares.jpg" alt="Preço de celular: ficha técnica ou marca? Cada aparelho em uma prateleira, acima ou abaixo do preço da ficha" width="100%"></a>
+</td>
+<td colspan="4" width="67%">
 <h3>O que define o preço de um celular</h3>
 <p>Com a mesma ficha técnica, Sony e Apple custam cerca de 80% acima da média das marcas.</p>
 <p><b><a href="https://arthurgoon.github.io/preco-de-celulares/">Abrir o dashboard</a></b> | <a href="https://github.com/ArthurGoon/preco-de-celulares">Código</a></p>
 </td>
-<td colspan="2" width="33%" valign="top">
+</tr>
+<tr>
+<td colspan="2" width="33%">
 <a href="https://arthurgoon.github.io/carreira-nfl/"><img src="imagens/nfl.jpg" alt="Quem está perto de deixar a NFL? No campo, um X marca cada um dos 75 em 100 corredores que jogam no máximo mais uma temporada" width="100%"></a>
+</td>
+<td colspan="4" width="67%">
 <h3>Quem está perto de deixar a NFL? (TCC)</h3>
 <p>O que muda o risco de cada jogador. Para um corredor, cinco jogos perdidos a mais vêm com 55% mais risco.</p>
 <p><b><a href="https://arthurgoon.github.io/carreira-nfl/">Arrastar o risco</a></b> | <a href="https://github.com/ArthurGoon/TCC_NFL">Tese e código</a></p>
 </td>
-<td colspan="2" width="33%" valign="top">
+</tr>
+<tr>
+<td colspan="2" width="33%">
 <a href="https://arthurgoon.github.io/salarios-nba/"><img src="imagens/salarios-nba.jpg" alt="Quanto ele ganha por ano? Haliburton de costas para o placar: 4,2 milhões de dólares. Quem joga igual recebe 25,4" width="100%"></a>
+</td>
+<td colspan="4" width="67%">
 <h3>O que explica o salário na NBA</h3>
 <p>Haliburton recebia 4,2 milhões de dólares, e quem joga igual, 25,4. No primeiro contrato manda a ordem do draft.</p>
 <p><b><a href="https://arthurgoon.github.io/salarios-nba/">Dar um palpite</a></b> | <a href="https://github.com/ArthurGoon/salarios-nba">Código</a></p>
