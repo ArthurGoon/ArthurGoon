@@ -40,7 +40,7 @@ Clique em uma imagem para abrir o projeto no navegador, sem instalar nada.
 <td colspan="3" width="50%" valign="top">
 <a href="https://arthurgoon.github.io/sobrevida/"><img src="imagens/sobrevida.jpg" alt="De cada 100 internados, quantos morrem? Cem pessoas diante de um hospital e 24 mortes previstas em 28 dias" width="100%"></a>
 <h3>Risco em internações respiratórias</h3>
-<p>Redes neurais contra modelos clássicos em 194 mil internações. Trocar de modelo mudou pouco; usar dados recentes ajudou mais.</p>
+<p>Redes neurais contra modelos clássicos em mais de 194 mil internações. Trocar de modelo mudou pouco; usar dados recentes ajudou mais.</p>
 <p><b><a href="https://arthurgoon.github.io/sobrevida/">Arrastar a idade</a></b> | <a href="https://github.com/ArthurGoon/sobrevida">Código</a></p>
 </td>
 </tr>
@@ -74,7 +74,7 @@ Clique em uma imagem para abrir o projeto no navegador, sem instalar nada.
 </td>
 <td colspan="4" width="67%">
 <h3>Quem está perto de deixar a NFL? (TCC)</h3>
-<p>O que muda o risco de cada jogador. Para um corredor, cinco jogos perdidos a mais vêm com 55% mais risco.</p>
+<p>O que muda o risco de cada jogador. Para um corredor, cinco jogos perdidos a mais vêm com 55% mais risco de deixar a liga.</p>
 <p><b><a href="https://arthurgoon.github.io/carreira-nfl/">Montar uma temporada</a></b> | <a href="https://github.com/ArthurGoon/TCC_NFL">Tese e código</a></p>
 </td>
 </tr>
@@ -105,7 +105,7 @@ I started out building dashboards for the product team. Then I took over a model
 
 - **[Vigil: website change alerts](https://github.com/ArthurGoon/Vigil)**: you mark a section of any page and get an alert when it changes. Server, scheduler, database, dashboard and automated tests. [Try it in the browser](https://arthurgoon.github.io/Vigil/).
 - **[Crop yield prediction with neural networks](https://github.com/ArthurGoon/safra-multimodal)**: PyTorch network that combines field data, rainfall and vegetation images to predict the yield of 16,000 planted areas. Its error was 20% lower than the best LightGBM. [Interactive page](https://arthurgoon.github.io/safra-multimodal/).
-- **[Risk in respiratory hospitalizations](https://github.com/ArthurGoon/sobrevida)**: neural networks against classical survival models on 194,000 hospital stays. Switching models changed little, and training on recent data helped more. [Interactive study](https://arthurgoon.github.io/sobrevida/).
+- **[Risk in respiratory hospitalizations](https://github.com/ArthurGoon/sobrevida)**: neural networks against classical survival models on more than 194,000 hospital stays. Switching models changed little, and training on recent data helped more. [Interactive study](https://arthurgoon.github.io/sobrevida/).
 - **[ClaimCheck: AI fact-checking](https://github.com/ArthurGoon/ClaimCheck)**: Chrome extension that checks the claims on a page. An LLM reads the text, searches the web for evidence and shows the source passage that decides. On 160 claims from a public fact-checking dataset, it got 80% right, and 95% when it gave a verdict. [Recorded demo](https://arthurgoon.github.io/ClaimCheck/).
 - **[Goal probability in the World Cup](https://github.com/ArthurGoon/chance-de-gol)**: trained on 2018 and tested on 2022, close to StatsBomb's commercial model (AUC of 0.80 versus 0.81). [Interactive shot map](https://arthurgoon.github.io/chance-de-gol/).
 - **[What drives the price of a smartphone](https://github.com/ArthurGoon/preco-de-celulares)**: with the same specs, Sony and Apple cost about 80% more than the average brand. [Interactive dashboard](https://arthurgoon.github.io/preco-de-celulares/).
