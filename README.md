@@ -48,7 +48,7 @@ Clique em uma imagem para abrir o projeto no navegador, sem instalar nada.
 <td colspan="3" width="50%" valign="top">
 <a href="https://arthurgoon.github.io/ClaimCheck/"><img src="imagens/ClaimCheck.jpg" alt="O site afirma. A fonte confirma? Uma frase marcada ligada ao trecho da Wikipedia, com o carimbo Refutada" width="100%"></a>
 <h3>ClaimCheck: verificação de fatos com IA</h3>
-<p>Extensão de Chrome que confere as afirmações de uma página e mostra o trecho da fonte que decide. Acertou 80% de 160 afirmações, e 95% quando deu uma resposta.</p>
+<p>Extensão de Chrome que confere as afirmações de uma página e mostra o trecho da fonte que decide. Acertou 80% de 160 afirmações.</p>
 <p><b><a href="https://arthurgoon.github.io/ClaimCheck/">Checar uma frase</a></b> | <a href="https://github.com/ArthurGoon/ClaimCheck">Código</a></p>
 </td>
 <td colspan="3" width="50%" valign="top">
