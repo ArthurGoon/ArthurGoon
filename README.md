@@ -4,7 +4,7 @@
 
 Em oito meses passei de estagiário a cientista de dados. Hoje, na InstaCarro, respondo sozinho por mais de 7 produtos de dados e IA.
 
-Comecei montando dashboards para o time de produto. Depois assumi um modelo que não evoluía havia meses, melhorei o resultado e ganhei espaço para tocar projetos inteiros. Desde então faço o caminho completo: entendo o problema com o time de negócio, preparo os dados, desenvolvo a solução, coloco no ar e acompanho o resultado.
+Comecei montando dashboards para o time de produto. Depois assumi um modelo, melhorei o resultado e ganhei espaço para tocar projetos inteiros. Desde então faço o caminho completo: entendo o problema com o time de negócio, preparo os dados, desenvolvo a solução, coloco no ar e acompanho o resultado.
 
 Fiz Estatística na UFSCar. É ela que me ajuda a separar um ganho real de uma coincidência e a explicar a diferença para quem não é da área.
 
@@ -101,7 +101,7 @@ Clique em uma imagem para abrir o projeto no navegador, sem instalar nada.
 
 In eight months I went from intern to data scientist. Today, at InstaCarro, I run more than 7 data and AI products on my own.
 
-I started out building dashboards for the product team. Then I took over a model that had not improved in months, raised its results and earned the room to run whole projects. Since then I have covered the full path: I work out the problem with the business team, prepare the data, develop the solution, ship it and track the results. I studied Statistics at UFSCar.
+I started out building dashboards for the product team. Then I took over a model, raised its results and earned the room to run whole projects. Since then I have covered the full path: I work out the problem with the business team, prepare the data, develop the solution, ship it and track the results. I studied Statistics at UFSCar.
 
 - **[Vigil: website change alerts](https://github.com/ArthurGoon/Vigil)**: you mark a section of any page and get an alert when it changes. Server, scheduler, database, dashboard and automated tests. [Try it in the browser](https://arthurgoon.github.io/Vigil/).
 - **[Crop yield prediction with neural networks](https://github.com/ArthurGoon/safra-multimodal)**: PyTorch network that combines field data, rainfall and vegetation images to predict the yield of 16,000 planted areas. Its error was 20% lower than the best LightGBM. [Interactive page](https://arthurgoon.github.io/safra-multimodal/).
