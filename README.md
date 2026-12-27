@@ -2,21 +2,21 @@
 
 **Cientista de Dados | Machine Learning, IA Generativa, Analytics e Engenharia de Dados**
 
-Em oito meses passei de estagiário a cientista de dados. Hoje, na InstaCarro, respondo sozinho por mais de 7 produtos de dados e IA.
+Na InstaCarro, cuido, de ponta a ponta, de mais de 7 produtos de dados e IA. Alguns já existiam e eu evoluí, outros criei do zero.
 
-Comecei montando dashboards para o time de produto. Depois assumi um modelo, melhorei o resultado e ganhei espaço para tocar projetos inteiros. Desde então faço o caminho completo: entendo o problema com o time de negócio, preparo os dados, desenvolvo a solução, coloco no ar e acompanho o resultado.
+No dia a dia, faço engenharia de dados, análise, modelagem, deploy, testes A/B e monitoramento. Colocar no ar é o começo do ciclo: comparo com a versão atual, analiso onde a nova ganhou e onde perdeu e uso isso para decidir o próximo teste.
 
-Fiz Estatística na UFSCar. É ela que me ajuda a separar um ganho real de uma coincidência e a explicar a diferença para quem não é da área.
+Fiz Estatística na UFSCar, onde aprendi modelagem, inferência, machine learning, experimentação, programação e engenharia de dados.
 
 ## O que eu faço
 
 | Área | Principais entregas | Ferramentas |
 |---|---|---|
-| **Análise de dados e BI** | KPIs, funil, testes A/B, análise estatística e dashboards | SQL, Power BI, Tableau, Looker, Metabase, Excel |
-| **Machine learning** | Classificação, regressão, análise de sobrevivência e detecção de anomalias, de modelos estatísticos a redes neurais | Python, R, Pandas, Scikit-Learn, XGBoost, LightGBM, PyTorch |
-| **IA generativa** | Agentes que consultam dados, respostas com citação da fonte, avaliação de acerto e custo | LangChain, LangGraph, Claude, GPT, Gemini |
+| **Análise de dados e BI** | Indicadores de produto, análise de funil, testes A/B, inferência estatística e dashboards | SQL, Power BI, Tableau, Looker, Metabase, Excel |
+| **Machine learning** | Modelagem preditiva (classificação e regressão), análise de sobrevivência, redes neurais e detecção de anomalias | Python, R, pandas, scikit-learn, XGBoost, LightGBM, PyTorch |
+| **IA generativa** | Agentes que geram e executam SQL, respostas com citação da fonte, avaliação de qualidade e custo | LangChain, LangGraph |
 | **Engenharia de dados** | Pipelines, ETL, modelagem e qualidade de dados | SQL, Databricks, PySpark, Airflow, Redshift |
-| **Produção e automação** | APIs, deploy, retreinamento e monitoramento de modelos, automação de processos | FastAPI, Docker, Kubernetes, MLflow, n8n, AWS, Google Cloud, Azure |
+| **Produção e automação** | Deploy de modelos por API, retreino automático, monitoramento, CI/CD e automação de processos | FastAPI, Docker, Kubernetes, MLflow, n8n, AWS, Google Cloud, Azure |
 
 ## Projetos
 
@@ -110,17 +110,19 @@ Todos juntos em **[arthurgoon.github.io](https://arthurgoon.github.io/)**. Ou cl
 
 **Data Scientist | Machine Learning, Generative AI, Analytics and Data Engineering**
 
-In eight months I went from intern to data scientist. Today, at InstaCarro, I run more than 7 data and AI products on my own.
+At InstaCarro, I run more than 7 data and AI products end to end. Some already existed and I improved them; others I created from scratch.
 
-I started out building dashboards for the product team. Then I took over a model, raised its results and earned the room to run whole projects. Since then I have covered the full path: I work out the problem with the business team, prepare the data, develop the solution, ship it and track the results. I studied Statistics at UFSCar.
+Day to day, I handle data engineering, analysis, modeling, deployment, A/B testing and monitoring. Going live is the start of the cycle: I compare it with the current version, analyze where the new one won and lost, and use that to decide the next test.
+
+I studied Statistics at UFSCar, where I learned modeling, inference, machine learning, experimentation, programming and data engineering.
 
 | Area | Main work | Tools |
 |---|---|---|
-| **Data analysis and BI** | KPIs, funnels, A/B tests, statistical analysis and dashboards | SQL, Power BI, Tableau, Looker, Metabase, Excel |
-| **Machine learning** | Classification, regression, survival analysis and anomaly detection, from statistical models to neural networks | Python, R, Pandas, Scikit-Learn, XGBoost, LightGBM, PyTorch |
-| **Generative AI** | Agents that query data, answers with source citations, accuracy and cost evaluation | LangChain, LangGraph, Claude, GPT, Gemini |
+| **Data analysis and BI** | Product metrics, funnel analysis, A/B tests, statistical inference and dashboards | SQL, Power BI, Tableau, Looker, Metabase, Excel |
+| **Machine learning** | Predictive modeling (classification and regression), survival analysis, neural networks and anomaly detection | Python, R, pandas, scikit-learn, XGBoost, LightGBM, PyTorch |
+| **Generative AI** | Agents that generate and run SQL, answers with source citations, quality and cost evaluation | LangChain, LangGraph |
 | **Data engineering** | Pipelines, ETL, data modeling and data quality | SQL, Databricks, PySpark, Airflow, Redshift |
-| **Production and automation** | APIs, deployment, model retraining and monitoring, process automation | FastAPI, Docker, Kubernetes, MLflow, n8n, AWS, Google Cloud, Azure |
+| **Production and automation** | Model deployment as APIs, automated retraining, monitoring, CI/CD and process automation | FastAPI, Docker, Kubernetes, MLflow, n8n, AWS, Google Cloud, Azure |
 
 All projects on one page: [arthurgoon.github.io](https://arthurgoon.github.io/)
 
