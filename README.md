@@ -41,7 +41,7 @@ Clique em uma imagem para abrir o projeto no navegador, sem instalar nada. Todos
 <p><b><a href="https://arthurgoon.github.io/safra-multimodal/">Mexer na lavoura</a></b> | <a href="https://github.com/ArthurGoon/safra-multimodal">Código</a></p>
 </td>
 <td colspan="3" width="50%" valign="top">
-<a href="https://arthurgoon.github.io/sobrevida/"><img src="imagens/sobrevida.jpg" alt="De cada 100 internados, quantos morrem? Cem pessoas diante de um hospital e 24 mortes previstas em 28 dias" width="100%"></a>
+<a href="https://arthurgoon.github.io/sobrevida/"><img src="imagens/sobrevida.jpg" alt="De cada 100 internados, quantos morrem? Cem pessoas diante de um hospital e 24 mortes previstas em 28 dias, aos 72 anos" width="100%"></a>
 <h3>Risco em internações respiratórias</h3>
 <p>Redes neurais contra modelos clássicos em mais de 194 mil internações. Trocar de modelo mudou pouco; usar dados recentes ajudou mais.</p>
 <p><b><a href="https://arthurgoon.github.io/sobrevida/">Arrastar a idade</a></b> | <a href="https://github.com/ArthurGoon/sobrevida">Código</a></p>
@@ -57,7 +57,7 @@ Clique em uma imagem para abrir o projeto no navegador, sem instalar nada. Todos
 <td colspan="3" width="50%" valign="top">
 <a href="https://arthurgoon.github.io/Vigil/"><img src="imagens/Vigil.jpg" alt="Marque. Durma. Acorde sabendo. À noite, um facho de luz ilumina o trecho circulado em um site: 38 lugares, R$ 60" width="100%"></a>
 <h3>Vigil: alertas de mudança em sites</h3>
-<p>Você marca um trecho de qualquer página e recebe um aviso quando ele muda. Tem servidor, agendador, banco de dados, painel e testes automatizados.</p>
+<p>Você marca um trecho de uma página e recebe um aviso quando ele muda. Tem servidor, agendador, banco de dados, painel e testes automatizados.</p>
 <p><b><a href="https://arthurgoon.github.io/Vigil/">Testar no navegador</a></b> | <a href="https://github.com/ArthurGoon/Vigil">Código</a></p>
 </td>
 </tr>
@@ -134,7 +134,7 @@ All projects on one page: [arthurgoon.github.io](https://arthurgoon.github.io/)
 - **[Crop yield prediction with neural networks](https://github.com/ArthurGoon/safra-multimodal)**: PyTorch network that combines field data, rainfall and vegetation images to predict yield for the 16,000 plots in the dataset. Its error was 20% lower than the best LightGBM. [Interactive page](https://arthurgoon.github.io/safra-multimodal/).
 - **[Risk in respiratory hospitalizations](https://github.com/ArthurGoon/sobrevida)**: neural networks against classical survival models on more than 194,000 hospital stays. Switching models changed little, and training on recent data helped more. [Interactive study](https://arthurgoon.github.io/sobrevida/).
 - **[ClaimCheck: AI fact-checking](https://github.com/ArthurGoon/ClaimCheck)**: Chrome extension that checks the claims on a page. An LLM extracts the claims, and the extension searches Wikipedia and shows the source passage that decides. On 160 true-or-false claims from a public fact-checking dataset, it got 128 right, 7 wrong and left 25 undecided. [Recorded demo](https://arthurgoon.github.io/ClaimCheck/).
-- **[Vigil: website change alerts](https://github.com/ArthurGoon/Vigil)**: you mark a section of any page and get an alert when it changes. Server, scheduler, database, dashboard and automated tests. [Try it in the browser](https://arthurgoon.github.io/Vigil/).
+- **[Vigil: website change alerts](https://github.com/ArthurGoon/Vigil)**: you mark a section of a page and get an alert when it changes. Server, scheduler, database, dashboard and automated tests. [Try it in the browser](https://arthurgoon.github.io/Vigil/).
 - **[What drives the price of a smartphone](https://github.com/ArthurGoon/preco-de-celulares)**: with the same specs, Sony and Apple cost about 80% more than the average brand. [Interactive dashboard](https://arthurgoon.github.io/preco-de-celulares/).
 - **[Goal probability in the World Cup](https://github.com/ArthurGoon/chance-de-gol)**: trained on 2018 and tested on 2022, ranks shots almost as well as StatsBomb's commercial model (AUC of 0.80 versus 0.81). [Interactive shot map](https://arthurgoon.github.io/chance-de-gol/).
 - **[Who is close to leaving the NFL? (undergraduate thesis)](https://github.com/ArthurGoon/TCC_NFL)**: what separates one player's risk from another's, across 1,151 players from 2012 to 2024. For a running back, five more missed games come with 55% more risk of leaving the league. For a receiver, what counts is being the team's target. [Interactive page](https://arthurgoon.github.io/carreira-nfl/).
