@@ -10,12 +10,13 @@ Fiz Estatística na UFSCar. É ela que me ajuda a separar um ganho real de uma c
 
 ## O que eu faço
 
-| Área | Entregas | Ferramentas |
+| Área | Principais entregas | Ferramentas |
 |---|---|---|
-| **Análise de dados** | Indicadores, funil, dashboards e testes A/B | SQL, Power BI, Tableau, Looker, Metabase, Excel |
-| **Machine learning** | Modelos de previsão, classificação e segmentação | Python, R, Pandas, Scikit-Learn, XGBoost, PyTorch |
-| **IA generativa** | Agentes, RAG e automações com LLMs | LangChain, LangGraph, n8n |
-| **Engenharia de dados** | Pipelines, ETL, APIs e monitoramento | Databricks, PySpark, Airflow, MLflow, Docker, FastAPI, AWS, Google Cloud, Azure |
+| **Análise de dados e BI** | KPIs, funil, testes A/B, análise estatística e dashboards | SQL, Power BI, Tableau, Looker, Metabase, Excel |
+| **Machine learning** | Classificação, regressão, análise de sobrevivência e detecção de anomalias, de modelos estatísticos a redes neurais | Python, R, Pandas, Scikit-Learn, XGBoost, LightGBM, PyTorch |
+| **IA generativa** | Agentes que consultam dados, respostas com citação da fonte, avaliação de acerto e custo | LangChain, LangGraph, Claude, GPT, Gemini |
+| **Engenharia de dados** | Pipelines, ETL, modelagem e qualidade de dados | SQL, Databricks, PySpark, Airflow, Redshift |
+| **Produção e automação** | APIs, deploy, retreinamento e monitoramento de modelos, automação de processos | FastAPI, Docker, Kubernetes, MLflow, n8n, AWS, Google Cloud, Azure |
 
 ## Projetos
 
@@ -48,24 +49,24 @@ Todos juntos em **[arthurgoon.github.io](https://arthurgoon.github.io/)**. Ou cl
 <td colspan="3" width="50%" valign="top">
 <a href="https://arthurgoon.github.io/ClaimCheck/"><img src="imagens/ClaimCheck.jpg" alt="O site afirma. A fonte confirma? Uma frase marcada ligada ao trecho da Wikipedia, com o carimbo Refutada" width="100%"></a>
 <h3>ClaimCheck: verificação de fatos com IA</h3>
-<p>Extensão de Chrome que confere as afirmações de uma página e mostra o trecho da fonte que decide. Acertou 80% de 160 afirmações.</p>
+<p>Extensão de Chrome que confere as afirmações de uma página e mostra o trecho da fonte que decide. Em 160 afirmações de uma base pública, acertou 128, errou 7 e deixou 25 em aberto.</p>
 <p><b><a href="https://arthurgoon.github.io/ClaimCheck/">Checar uma frase</a></b> | <a href="https://github.com/ArthurGoon/ClaimCheck">Código</a></p>
 </td>
 <td colspan="3" width="50%" valign="top">
-<a href="https://arthurgoon.github.io/chance-de-gol/"><img src="imagens/chance-de-gol.jpg" alt="Qualidade ou sorte? Os chutes de Mbappé no campo: 10 gols, 4,9 esperados" width="100%"></a>
-<h3>Chance de gol nas Copas do Mundo</h3>
-<p>Quem fez mais gols do que o esperado, e quanto disso cabe na sorte. O modelo ordena os chutes quase tão bem quanto o da StatsBomb (AUC de 0,80 contra 0,81).</p>
-<p><b><a href="https://arthurgoon.github.io/chance-de-gol/">Rever os chutes</a></b> | <a href="https://github.com/ArthurGoon/chance-de-gol">Código</a></p>
+<a href="https://arthurgoon.github.io/em-dia/"><img src="imagens/em-dia.jpg" alt="De cada R$ 100 em crédito rural de pessoas, quanto está atrasado? R$ 8,75, em um código de barras com as barras atrasadas em vermelho" width="100%"></a>
+<h3>Em Dia: agente de IA para dados de crédito</h3>
+<p>Você pergunta em português, o agente escreve o SQL e o código decide se ele pode rodar, sobre 14,3 milhões de linhas do Banco Central. O modelo mais barato acertou 39 de 40 perguntas de teste.</p>
+<p><b><a href="https://arthurgoon.github.io/em-dia/">Trocar a pergunta</a></b> | <a href="https://github.com/ArthurGoon/em-dia">Código</a></p>
 </td>
 </tr>
 <tr>
 <td colspan="2" width="33%">
-<a href="https://arthurgoon.github.io/em-dia/"><img src="imagens/em-dia.jpg" alt="De cada R$ 100 em crédito rural de pessoas, quanto está atrasado? R$ 8,75, em um código de barras com as barras atrasadas em vermelho" width="100%"></a>
+<a href="https://arthurgoon.github.io/chance-de-gol/"><img src="imagens/chance-de-gol.jpg" alt="Qualidade ou sorte? Os chutes de Mbappé no campo: 10 gols, 4,9 esperados" width="100%"></a>
 </td>
 <td colspan="4" width="67%">
-<h3>Em Dia: agente de IA para dados de crédito</h3>
-<p>Você pergunta em português e ele monta a consulta, confere e responde com dados do Banco Central. O modelo mais barato acertou 39 de 40 perguntas de teste.</p>
-<p><b><a href="https://arthurgoon.github.io/em-dia/">Trocar a pergunta</a></b> | <a href="https://github.com/ArthurGoon/em-dia">Código</a></p>
+<h3>Chance de gol nas Copas do Mundo</h3>
+<p>Quem fez mais gols do que o esperado, e quanto disso cabe na sorte. O modelo ordena os chutes quase tão bem quanto o da StatsBomb (AUC de 0,80 contra 0,81).</p>
+<p><b><a href="https://arthurgoon.github.io/chance-de-gol/">Rever os chutes</a></b> | <a href="https://github.com/ArthurGoon/chance-de-gol">Código</a></p>
 </td>
 </tr>
 <tr>
@@ -113,14 +114,22 @@ In eight months I went from intern to data scientist. Today, at InstaCarro, I ru
 
 I started out building dashboards for the product team. Then I took over a model, raised its results and earned the room to run whole projects. Since then I have covered the full path: I work out the problem with the business team, prepare the data, develop the solution, ship it and track the results. I studied Statistics at UFSCar.
 
+| Area | Main work | Tools |
+|---|---|---|
+| **Data analysis and BI** | KPIs, funnels, A/B tests, statistical analysis and dashboards | SQL, Power BI, Tableau, Looker, Metabase, Excel |
+| **Machine learning** | Classification, regression, survival analysis and anomaly detection, from statistical models to neural networks | Python, R, Pandas, Scikit-Learn, XGBoost, LightGBM, PyTorch |
+| **Generative AI** | Agents that query data, answers with source citations, accuracy and cost evaluation | LangChain, LangGraph, Claude, GPT, Gemini |
+| **Data engineering** | Pipelines, ETL, data modeling and data quality | SQL, Databricks, PySpark, Airflow, Redshift |
+| **Production and automation** | APIs, deployment, model retraining and monitoring, process automation | FastAPI, Docker, Kubernetes, MLflow, n8n, AWS, Google Cloud, Azure |
+
 All projects on one page: [arthurgoon.github.io](https://arthurgoon.github.io/)
 
 - **[Vigil: website change alerts](https://github.com/ArthurGoon/Vigil)**: you mark a section of any page and get an alert when it changes. Server, scheduler, database, dashboard and automated tests. [Try it in the browser](https://arthurgoon.github.io/Vigil/).
 - **[Crop yield prediction with neural networks](https://github.com/ArthurGoon/safra-multimodal)**: PyTorch network that combines field data, rainfall and vegetation images to predict the yield of 16,000 planted areas. Its error was 20% lower than the best LightGBM. [Interactive page](https://arthurgoon.github.io/safra-multimodal/).
 - **[Risk in respiratory hospitalizations](https://github.com/ArthurGoon/sobrevida)**: neural networks against classical survival models on more than 194,000 hospital stays. Switching models changed little, and training on recent data helped more. [Interactive study](https://arthurgoon.github.io/sobrevida/).
-- **[ClaimCheck: AI fact-checking](https://github.com/ArthurGoon/ClaimCheck)**: Chrome extension that checks the claims on a page. An LLM reads the text, searches Wikipedia for evidence and shows the source passage that decides. On 160 claims from a public fact-checking dataset, it got 80% right. [Recorded demo](https://arthurgoon.github.io/ClaimCheck/).
+- **[ClaimCheck: AI fact-checking](https://github.com/ArthurGoon/ClaimCheck)**: Chrome extension that checks the claims on a page. An LLM reads the text, searches Wikipedia for evidence and shows the source passage that decides. On 160 claims from a public fact-checking dataset, it got 128 right, 7 wrong and left 25 undecided. [Recorded demo](https://arthurgoon.github.io/ClaimCheck/).
+- **[Em Dia: an AI agent for credit data](https://github.com/ArthurGoon/em-dia)**: you ask in Portuguese, the agent writes the SQL and the code decides whether it can run, over 14.3 million rows from the Central Bank of Brazil. The cheapest model got 39 of 40 test questions right. [Interactive page](https://arthurgoon.github.io/em-dia/).
 - **[Goal probability in the World Cup](https://github.com/ArthurGoon/chance-de-gol)**: trained on 2018 and tested on 2022, close to StatsBomb's commercial model (AUC of 0.80 versus 0.81). [Interactive shot map](https://arthurgoon.github.io/chance-de-gol/).
-- **[Em Dia: an AI agent for credit data](https://github.com/ArthurGoon/em-dia)**: you ask in Portuguese, it writes the query, checks it and answers with data from the Central Bank of Brazil. The cheapest model got 39 of 40 test questions right. [Interactive page](https://arthurgoon.github.io/em-dia/).
 - **[What drives the price of a smartphone](https://github.com/ArthurGoon/preco-de-celulares)**: with the same specs, Sony and Apple cost about 80% more than the average brand. [Interactive dashboard](https://arthurgoon.github.io/preco-de-celulares/).
 - **[Who is close to leaving the NFL? (undergraduate thesis)](https://github.com/ArthurGoon/TCC_NFL)**: what separates one player's risk from another's, across 1,151 players from 2012 to 2024. For a running back, five more missed games come with 55% more risk of leaving the league. For a receiver, what counts is being the team's target. [Interactive page](https://arthurgoon.github.io/carreira-nfl/).
 - **[What explains NBA salaries](https://github.com/ArthurGoon/salarios-nba)**: the 446 salaries of 2022-23 against what each player's game suggests. On the first contract, draft order rules. After that, stats and age do. [Interactive page](https://arthurgoon.github.io/salarios-nba/).
