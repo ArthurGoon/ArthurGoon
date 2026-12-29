@@ -29,7 +29,7 @@ Clique em uma imagem para abrir o projeto no navegador, sem instalar nada. Todos
 <td colspan="6" width="100%" valign="top">
 <a href="https://arthurgoon.github.io/em-dia/"><img src="imagens/em-dia.jpg" alt="De cada R$ 100 em crédito rural de pessoas, quanto está atrasado? R$ 8,75, em um código de barras com as barras atrasadas em vermelho" width="100%"></a>
 <h3>Em Dia: agente de IA para dados de crédito</h3>
-<p>Você pergunta em português, o agente escreve o SQL e o código valida a consulta antes de rodar, sobre 14,3 milhões de linhas do Banco Central. O modelo mais barato acertou 39 de 40 perguntas de teste.</p>
+<p>Você pergunta em português, o agente escreve o SQL e o código valida a consulta antes de rodar, sobre 14,3 milhões de linhas do Banco Central. Um modelo barato acertou 29 de 30 perguntas difíceis; sem a base pronta, 17.</p>
 <p><b><a href="https://arthurgoon.github.io/em-dia/">Trocar a pergunta</a></b> | <a href="https://github.com/ArthurGoon/em-dia">Código</a></p>
 </td>
 </tr>
@@ -130,7 +130,7 @@ I work with Python, SQL and R.
 
 All projects on one page: [arthurgoon.github.io](https://arthurgoon.github.io/)
 
-- **[Em Dia: an AI agent for credit data](https://github.com/ArthurGoon/em-dia)**: you ask in Portuguese, the agent writes the SQL and the code decides whether it can run, over 14.3 million rows from the Central Bank of Brazil. The cheapest model got 39 of 40 test questions right. [Interactive page](https://arthurgoon.github.io/em-dia/).
+- **[Em Dia: an AI agent for credit data](https://github.com/ArthurGoon/em-dia)**: you ask in Portuguese, the agent writes the SQL and the code decides whether it can run, over 14.3 million rows from the Central Bank of Brazil. A cheap model got 29 of 30 hard questions right; without the prepared database, 17. [Interactive page](https://arthurgoon.github.io/em-dia/).
 - **[Crop yield prediction with neural networks](https://github.com/ArthurGoon/safra-multimodal)**: PyTorch network that combines field data, rainfall and vegetation images to predict yield for the 16,000 plots in the dataset. Its error was 20% lower than the best LightGBM. [Interactive page](https://arthurgoon.github.io/safra-multimodal/).
 - **[Risk in respiratory hospitalizations](https://github.com/ArthurGoon/sobrevida)**: neural networks against classical survival models on more than 194,000 hospital stays. Switching models changed little, and training on recent data helped more. [Interactive study](https://arthurgoon.github.io/sobrevida/).
 - **[ClaimCheck: AI fact-checking](https://github.com/ArthurGoon/ClaimCheck)**: Chrome extension that checks the claims on a page. An LLM extracts the claims, and the extension searches Wikipedia and shows the source passage that decides. On 160 true-or-false claims from a public fact-checking dataset, it got 128 right, 7 wrong and left 25 undecided. [Recorded demo](https://arthurgoon.github.io/ClaimCheck/).
